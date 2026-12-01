@@ -11,13 +11,13 @@
       "changelog": "/WINDOWS/CHANGELOG.md",
       "releases": [
         {
-          "version": "4.0",
-          "name": "26H2 Edition",
+          "version": "4.0.1",
+          "name": "26H2 Edition - Bug Fix",
           "channel": "stable",
-          "releaseDate": "2026-09-30",
+          "releaseDate": "2026-11-05",
           "branch": "main",
-          "tag": "windows-v4.0",
-          "url": "https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/windows-v4.0",
+          "tag": "windows-v4.0.1",
+          "url": "https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/windows-v4.0.1",
           "prerelease": false
         }
       ]

@@ -67,7 +67,7 @@ Full documentation for the OpenIntuneBaseline is available at **[docs.openintune
 
 | Platform | Release Status | Current Release | Documentation | Change Log |
 |:---:|:---:|:---:|:---:|:---:|
-| [Windows](/WINDOWS) | Stable | [v4.0](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/windows-v4.0) | [Link](https://docs.openintunebaseline.com/platforms/windows/) | [Link](/WINDOWS/CHANGELOG.md) |
+| [Windows](/WINDOWS) | Stable | [v4.0.1](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/windows-v4.0.1) | [Link](https://docs.openintunebaseline.com/platforms/windows/) | [Link](/WINDOWS/CHANGELOG.md) |
 | [Windows 365](/WINDOWS365) | Unstable | [v1.0](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/win365-v1.0) | [Link](https://docs.openintunebaseline.com/platforms/windows365/) | [Link](/WINDOWS365/CHANGELOG.md) |
 | [MacOS](/MACOS) | Unstable<br>Beta | [v1.0](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/releases/tag/macos-v1.0)<br>[v2.0 Beta](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/tree/macos-v2.0-beta) | [Link](https://docs.openintunebaseline.com/platforms/macos/) | [Link](/MACOS/CHANGELOG.md) |
 | [iOS](/IOS) | Beta | [v1.0 Beta](https://github.com/SkipToTheEndpoint/OpenIntuneBaseline/tree/ios-v1.0-beta) | [Link](https://docs.openintunebaseline.com/platforms/ios/) | - |
