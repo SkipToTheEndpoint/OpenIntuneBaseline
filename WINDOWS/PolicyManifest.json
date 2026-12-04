@@ -141,7 +141,7 @@
       "policyType": "EndpointSecurity",
       "scope": "User",
       "addedIn": "3.4",
-      "status": "active",
+      "status": "deprecated",
       "supersededBy": [],
       "conflicts": [
         "445BF199-4BB1-49B3-AB70-FFE4B243AEDC"
